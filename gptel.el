@@ -1885,6 +1885,9 @@ context for the ediff session."
   (interactive "p")
   (gptel--previous-variant (- arg)))
 
+;; File associations
+(add-to-list 'auto-mode-alist '("\\.gptel\\'" . (lambda () (funcall gptel-default-mode) (gptel-mode))))
+
 (provide 'gptel)
 ;;; gptel.el ends here
 
